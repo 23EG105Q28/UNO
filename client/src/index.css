@@ -1,0 +1,416 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* LIGHT MODE - UNO themed vibrant colors */
+:root {
+  --button-outline: rgba(0,0,0, .10);
+  --badge-outline: rgba(0,0,0, .05);
+
+  --opaque-button-border-intensity: -8;
+
+  --elevate-1: rgba(0,0,0, .03);
+  --elevate-2: rgba(0,0,0, .08);
+
+  --background: 220 20% 97%;
+  --foreground: 220 25% 10%;
+
+  --border: 220 15% 88%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 220 25% 10%;
+  --card-border: 220 15% 90%;
+
+  --sidebar: 220 20% 95%;
+  --sidebar-foreground: 220 25% 15%;
+  --sidebar-border: 220 15% 88%;
+  --sidebar-primary: 0 85% 55%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 220 15% 92%;
+  --sidebar-accent-foreground: 220 25% 15%;
+  --sidebar-ring: 0 85% 55%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 220 25% 10%;
+  --popover-border: 220 15% 88%;
+
+  --primary: 0 85% 55%;
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 220 15% 94%;
+  --secondary-foreground: 220 25% 20%;
+
+  --muted: 220 15% 94%;
+  --muted-foreground: 220 15% 45%;
+
+  --accent: 45 95% 55%;
+  --accent-foreground: 45 95% 15%;
+
+  --destructive: 0 75% 50%;
+  --destructive-foreground: 0 0% 100%;
+
+  --input: 220 15% 85%;
+  --ring: 0 85% 55%;
+  --chart-1: 0 85% 55%;
+  --chart-2: 210 85% 50%;
+  --chart-3: 120 60% 45%;
+  --chart-4: 45 95% 55%;
+  --chart-5: 280 65% 55%;
+
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: 'Fira Code', monospace;
+  --radius: .5rem;
+  --shadow-2xs: 0px 1px 2px 0px hsl(220 25% 10% / 0.03);
+  --shadow-xs: 0px 1px 3px 0px hsl(220 25% 10% / 0.05);
+  --shadow-sm: 0px 2px 4px 0px hsl(220 25% 10% / 0.06);
+  --shadow: 0px 4px 8px -2px hsl(220 25% 10% / 0.08);
+  --shadow-md: 0px 6px 12px -3px hsl(220 25% 10% / 0.10);
+  --shadow-lg: 0px 12px 24px -6px hsl(220 25% 10% / 0.12);
+  --shadow-xl: 0px 20px 40px -8px hsl(220 25% 10% / 0.15);
+  --shadow-2xl: 0px 32px 64px -12px hsl(220 25% 10% / 0.20);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+
+  --sidebar-primary-border: hsl(var(--sidebar-primary));
+  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --sidebar-accent-border: hsl(var(--sidebar-accent));
+  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --primary-border: hsl(var(--primary));
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --secondary-border: hsl(var(--secondary));
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --accent-border: hsl(var(--accent));
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --destructive-border: hsl(var(--destructive));
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* UNO card colors */
+  --uno-red: 0 85% 55%;
+  --uno-blue: 210 85% 50%;
+  --uno-green: 120 60% 40%;
+  --uno-yellow: 45 95% 55%;
+  --uno-wild: 280 65% 45%;
+}
+
+.dark {
+  --button-outline: rgba(255,255,255, .10);
+  --badge-outline: rgba(255,255,255, .05);
+  --opaque-button-border-intensity: 9;
+
+  --elevate-1: rgba(255,255,255, .04);
+  --elevate-2: rgba(255,255,255, .09);
+
+  --background: 220 20% 8%;
+  --foreground: 220 10% 95%;
+
+  --border: 220 15% 18%;
+
+  --card: 220 20% 12%;
+  --card-foreground: 220 10% 95%;
+  --card-border: 220 15% 20%;
+
+  --sidebar: 220 20% 10%;
+  --sidebar-foreground: 220 10% 90%;
+  --sidebar-border: 220 15% 18%;
+  --sidebar-primary: 0 80% 55%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 220 15% 15%;
+  --sidebar-accent-foreground: 220 10% 90%;
+  --sidebar-ring: 0 80% 55%;
+
+  --popover: 220 20% 12%;
+  --popover-foreground: 220 10% 95%;
+  --popover-border: 220 15% 20%;
+
+  --primary: 0 80% 55%;
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 220 15% 18%;
+  --secondary-foreground: 220 10% 90%;
+
+  --muted: 220 15% 18%;
+  --muted-foreground: 220 10% 55%;
+
+  --accent: 45 90% 50%;
+  --accent-foreground: 45 90% 10%;
+
+  --destructive: 0 70% 50%;
+  --destructive-foreground: 0 0% 100%;
+
+  --input: 220 15% 22%;
+  --ring: 0 80% 55%;
+  --chart-1: 0 80% 55%;
+  --chart-2: 210 80% 55%;
+  --chart-3: 120 55% 50%;
+  --chart-4: 45 90% 55%;
+  --chart-5: 280 60% 60%;
+
+  --shadow-2xs: 0px 1px 2px 0px hsl(0 0% 0% / 0.20);
+  --shadow-xs: 0px 1px 3px 0px hsl(0 0% 0% / 0.25);
+  --shadow-sm: 0px 2px 4px 0px hsl(0 0% 0% / 0.30);
+  --shadow: 0px 4px 8px -2px hsl(0 0% 0% / 0.35);
+  --shadow-md: 0px 6px 12px -3px hsl(0 0% 0% / 0.40);
+  --shadow-lg: 0px 12px 24px -6px hsl(0 0% 0% / 0.45);
+  --shadow-xl: 0px 20px 40px -8px hsl(0 0% 0% / 0.50);
+  --shadow-2xl: 0px 32px 64px -12px hsl(0 0% 0% / 0.55);
+
+  --uno-red: 0 80% 55%;
+  --uno-blue: 210 80% 55%;
+  --uno-green: 120 55% 50%;
+  --uno-yellow: 45 90% 55%;
+  --uno-wild: 280 60% 55%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  input[type="search"]::-webkit-search-cancel-button {
+    @apply hidden;
+  }
+
+  [contenteditable][data-placeholder]:empty::before {
+    content: attr(data-placeholder);
+    color: hsl(var(--muted-foreground));
+    pointer-events: none;
+  }
+
+  .no-default-hover-elevate {}
+  .no-default-active-elevate {}
+
+  .toggle-elevate::before,
+  .toggle-elevate-2::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    border-radius: inherit;
+    z-index: -1;
+  }
+
+  .toggle-elevate.toggle-elevated::before {
+    background-color: var(--elevate-2);
+  }
+
+  .border.toggle-elevate::before {
+    inset: -1px;
+  }
+
+  .hover-elevate:not(.no-default-hover-elevate),
+  .active-elevate:not(.no-default-active-elevate),
+  .hover-elevate-2:not(.no-default-hover-elevate),
+  .active-elevate-2:not(.no-default-active-elevate) {
+    position: relative;
+    z-index: 0;
+  }
+
+  .hover-elevate:not(.no-default-hover-elevate)::after,
+  .active-elevate:not(.no-default-active-elevate)::after,
+  .hover-elevate-2:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:not(.no-default-active-elevate)::after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    border-radius: inherit;
+    z-index: 999;
+  }
+
+  .hover-elevate:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-1);
+  }
+
+  .hover-elevate-2:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-2);
+  }
+
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate-2:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate-2:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after {
+    inset: -1px;
+  }
+
+  /* UNO card styles */
+  .uno-card {
+    @apply relative rounded-lg transition-all duration-200;
+    aspect-ratio: 2.5 / 3.5;
+  }
+
+  .uno-card-red {
+    background: linear-gradient(135deg, hsl(var(--uno-red)) 0%, hsl(0 75% 45%) 100%);
+  }
+
+  .uno-card-blue {
+    background: linear-gradient(135deg, hsl(var(--uno-blue)) 0%, hsl(210 75% 40%) 100%);
+  }
+
+  .uno-card-green {
+    background: linear-gradient(135deg, hsl(var(--uno-green)) 0%, hsl(120 50% 30%) 100%);
+  }
+
+  .uno-card-yellow {
+    background: linear-gradient(135deg, hsl(var(--uno-yellow)) 0%, hsl(45 85% 45%) 100%);
+  }
+
+  .uno-card-wild {
+    background: conic-gradient(
+      hsl(var(--uno-red)) 0deg,
+      hsl(var(--uno-yellow)) 90deg,
+      hsl(var(--uno-green)) 180deg,
+      hsl(var(--uno-blue)) 270deg,
+      hsl(var(--uno-red)) 360deg
+    );
+  }
+
+  .uno-card-back {
+    background: linear-gradient(135deg, hsl(220 30% 15%) 0%, hsl(220 30% 25%) 100%);
+  }
+
+  .uno-card-playable {
+    @apply ring-2 ring-white/50 ring-offset-2 ring-offset-background;
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 0 10px 2px rgba(255, 255, 255, 0.3); }
+    50% { box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.5); }
+  }
+
+  .direction-indicator {
+    animation: rotate-direction 3s linear infinite;
+  }
+
+  .direction-indicator-reverse {
+    animation: rotate-direction 3s linear infinite reverse;
+  }
+
+  @keyframes rotate-direction {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  /* Player avatar glow for current turn */
+  .current-turn-glow {
+    animation: turn-glow 1.5s ease-in-out infinite;
+  }
+
+  @keyframes turn-glow {
+    0%, 100% { box-shadow: 0 0 15px 3px hsl(var(--primary) / 0.5); }
+    50% { box-shadow: 0 0 25px 8px hsl(var(--primary) / 0.8); }
+  }
+
+  /* Card fan layout */
+  .card-fan {
+    display: flex;
+    justify-content: center;
+    position: relative;
+  }
+
+  .card-fan > * {
+    transition: filter 0.2s ease-out, box-shadow 0.2s ease-out;
+  }
+
+  .card-fan > *:hover {
+    filter: brightness(1.15);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    z-index: 50;
+  }
+
+  /* Advanced animations */
+  @keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+
+  .animate-shimmer {
+    animation: shimmer 2s infinite;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+  }
+
+  @keyframes pulse-subtle {
+    0%, 100% { box-shadow: 0 0 15px 3px rgba(255,255,255,0.3); }
+    50% { box-shadow: 0 0 25px 8px rgba(255,255,255,0.5); }
+  }
+
+  .animate-pulse-subtle {
+    animation: pulse-subtle 1.5s ease-in-out infinite;
+  }
+
+  @keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  .animate-spin-slow {
+    animation: spin-slow 4s linear infinite;
+  }
+
+  .animate-spin-slow-reverse {
+    animation: spin-slow 4s linear infinite reverse;
+  }
+
+  @keyframes fade-in-out {
+    0% { opacity: 0; transform: translateX(-50%) translateY(-10px); }
+    15% { opacity: 1; transform: translateX(-50%) translateY(0); }
+    85% { opacity: 1; transform: translateX(-50%) translateY(0); }
+    100% { opacity: 0; transform: translateX(-50%) translateY(-10px); }
+  }
+
+  .animate-fade-in-out {
+    animation: fade-in-out 3s ease-in-out forwards;
+  }
+
+  /* Game table felt texture */
+  .game-table {
+    background: 
+      radial-gradient(ellipse at center, hsl(155 60% 25%) 0%, hsl(155 60% 15%) 100%),
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.08'/%3E%3C/svg%3E");
+  }
+
+  /* Emote float animation */
+  @keyframes emote-float {
+    0% { opacity: 0; transform: translateY(0) scale(0.5); }
+    15% { opacity: 1; transform: translateY(-10px) scale(1); }
+    85% { opacity: 1; transform: translateY(-40px) scale(1); }
+    100% { opacity: 0; transform: translateY(-60px) scale(0.8); }
+  }
+
+  .animate-emote-float {
+    animation: emote-float 2s ease-out forwards;
+  }
+
+  /* Card deal animation */
+  @keyframes card-deal {
+    0% { opacity: 0; transform: translateY(-100px) rotate(-180deg) scale(0.5); }
+    100% { opacity: 1; transform: translateY(0) rotate(0deg) scale(1); }
+  }
+
+  .animate-card-deal {
+    animation: card-deal 0.4s ease-out forwards;
+  }
+
+  /* Card play animation */
+  @keyframes card-play {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); opacity: 0; }
+  }
+
+  .animate-card-play {
+    animation: card-play 0.3s ease-out forwards;
+  }
+}
